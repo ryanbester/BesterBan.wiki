@@ -48,7 +48,7 @@ The password for the database
 
 ## `bedrock-prefix`
 
-**Default value: *
+**Default value:** *
 
 If your server is Java only, you can ignore this option.
 
