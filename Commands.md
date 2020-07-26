@@ -10,6 +10,38 @@ Bans a player from the whole network permanently.
 
 **Permission:** `besterban.networkban`
 
+## `/serverban`
+
+Bans a player from a server permanently.
+
+**Usage:** `/serverban <player> <server> <reason>`
+
+**Permission:** `besterban.serverban`
+
+## `/tempnetworkban`
+
+Bans a player from the whole network temporarily.
+
+**Usage:** `/tempnetworkban <player> <duration> <reason>`
+
+**Permission:** `besterban.tempnetworkban`
+
+## `/tempserverban`
+
+Bans a player from a server temporarily.
+
+**Usage:** `/tempserverban <player> <server> <duration> <reason>`
+
+**Permission:** `besterban.tempserverban`
+
+## `/unban`
+
+Unbans a player from the whole network, or from a certain server if a server is specified.
+
+**Usage:** `/unban <player> [server]`
+
+**Permission:** `besterban.unban`
+
 # Parameters
 
 ## Player
