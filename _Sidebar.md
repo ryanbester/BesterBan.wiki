@@ -1,0 +1,6 @@
+* [Home](home)
+* [Installation](installation)
+* [Configuration](configuration)
+* [Permissions](permissions)
+* [Customisation](customisation)
+* [Commands](commands)
